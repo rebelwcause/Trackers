@@ -25,7 +25,6 @@
 "&ui-instrumentation-components-beacon.instrumentationbeacon.senddata=1",
 "-120-600.",
 "-120_600_",
-"-120x600-",
 "-120x600.",
 "-120x600_",
 "-160-600.",
@@ -192,6 +191,7 @@
 ".gatracking.js",
 ".getblueshift.com/q/",
 ".gif?log=",
+".gif?puid=",
 ".gif?stat=open",
 ".goodwell18.com/track/",
 ".google-analytics.com/",
@@ -1917,7 +1917,6 @@
 "/insighttrk/tracker.do?",
 "/insitemetrics/urmj/ujutilv2sll.js",
 "/instantpage.js",
-"/instart.js",
 "/intake/v2/rum.js",
 "/interaction/beacon",
 "/intercept/intercept.js",
@@ -2750,6 +2749,7 @@
 "/referrer_invisible.js",
 "/referrer_tracking.js",
 "/reftracker.js",
+"/relevanceapi/visitorinfo",
 "/remote-weblab-triggers/",
 "/render-ad.php?ad_id=",
 "/render-sidebar-ad.php?ad_id=",
@@ -3218,7 +3218,6 @@
 "/tc_imp.gif?",
 "/tccl.min.js",
 "/tck/gif/",
-"/teal-comscore-",
 "/teal-gcianalytics-",
 "/tealeaf.config.js",
 "/tealeaf.js",
@@ -3332,6 +3331,7 @@
 "/track_pixel?",
 "/track_proxy?",
 "/track_stat?",
+"/track_ua.gif?",
 "/track_video.php?id=",
 "/track_visit.js",
 "/track_visit?",
@@ -3377,7 +3377,6 @@
 "/tracking/common.html",
 "/tracking/cookies?",
 "/tracking/csp?",
-"/tracking/digitaldata.js",
 "/tracking/email.php",
 "/tracking/events/",
 "/tracking/events?",
@@ -3407,7 +3406,6 @@
 "/tracking?referrer",
 "/tracking?t=",
 "/tracking?vs=",
-"/tracking_id_",
 "/tracking_pixel",
 "/tracking_unitary/",
 "/trackingapi?type=",
@@ -3416,8 +3414,6 @@
 "/trackingcode.js",
 "/trackingcookies.",
 "/trackingdtm.js",
-"/trackingeventsblocks/",
-"/trackingfooter.js",
 "/trackingga.js",
 "/trackinghandler.js",
 "/trackingheader.js",
@@ -4213,6 +4209,7 @@
 "agoda.net/v2/track",
 "agronews.com/js/tagmanager",
 "ai-sdk.dev/api/track",
+"ai-watch.live/__l5e/trackevents",
 "aichaoxing.com/res/cx_stat.js",
 "aim.cloudflare.com/__log",
 "airgreenland.com/tracking/",
@@ -4493,7 +4490,6 @@
 "apnews.com/newrelic/newrelic.browser.prod.js",
 "app-api.vidjet.io/track-event",
 "app-bnkr.b-cdn.net/js/lv.js",
-"app-de-na1.niceincontact.com/logger-public",
 "app-web-server.imagen-ai-op.com/analytics/",
 "app.abralytics.com/assets/tracker/index.js",
 "app.airlift.net/assets/affpix.js",
@@ -4952,6 +4948,7 @@
 "camxpress.com/api/metrics",
 "canada.com/js/analytics/",
 "canadiantire.ca/aiq/analytics_ctr_prod.js",
+"canadiantire.ca/metrix/",
 "canstockphoto.com/server.php?rqst=track",
 "canva.com/_ajax/ae/createbatch",
 "canva.com/gtg/",
@@ -5074,6 +5071,7 @@
 "cdnplanet.com/static/rum/rum.js",
 "cdnpure.com/static/js/ads-",
 "cdntbl.com/gtm/",
+"cdnweb.aoscdn.com/wxhawk.js",
 "cdnweb.avansas.com/_ui/shared/js/analyticsmediator.js",
 "cdp.nrs.ai/api/ingest",
 "cdp.vercel.com/rs/",
@@ -5400,6 +5398,7 @@
 "d.bidmatic.io/tracking/",
 "d.linker-network.me/viewable",
 "d1d3jupgwm7m5r.cloudfront.net/prod/cloudfrontvideotracker.",
+"d278b99mxfjjr4.cloudfront.net/wp-content/themes/town-square/assets/js/takeover-ads.js",
 "d27s92d8z1yatv.cloudfront.net/js/jquery.jw.analitycs.js",
 "d2badvwg0mti9p.cloudfront.net/script.js",
 "d2c7xlmseob604.cloudfront.net/tracker.min.js",
@@ -5434,7 +5433,6 @@
 "data.api.canalplus.com/event",
 "data.biliintl.com/log",
 "data.cheatography.com/banana.js",
-"data.clickocean.io/actions/",
 "data.dailyhunt.in/topics/analytics-events",
 "data.gov.in/ogdp-stats-",
 "data.joongna.com/log/",
@@ -5705,7 +5703,6 @@
 "emea.flow.microsoft.com/providers/internal.telemetry",
 "emrld.ltd/collect",
 "emrldco.com/collect",
-"emrldtp.cc/collect",
 "emrldtp.com/collect",
 "ems.youku.com/event?",
 "emule-security.org/tracker.js",
@@ -5817,6 +5814,7 @@
 "faphouse.com/collector/",
 "fapturbo.com/testoid/",
 "farfetch.net/v1/marketing/trackings",
+"faro.mgmt.hancom.io/collect",
 "fashionista.com/.api/admiral",
 "fast.wistia.net/assets/external/googleads.js",
 "fastcdn.co/js/sptw.",
@@ -6124,6 +6122,7 @@
 "gocharting.com/ads_google.html",
 "godaddy.com/js/gdwebbeacon.js",
 "gofundme.com/track",
+"gogoanime.is/anclytic-ajax",
 "gogoanime.me/zenny/",
 "goldgay.tv/analytics.js",
 "goldgay.tv/stats.gif",
@@ -7011,6 +7010,7 @@
 "microsoft.com/echo/etc.clientlibs/microsoft/clientlibs/exp-analytics/",
 "microsoft.com/etc.clientlibs/microsoft/clientlibs/exp-analytics/",
 "middletownpress.com/413gkwmt/init.js",
+"milffuck.fun/_s/v.js",
 "military1st.com/datalayer/index/events?",
 "mimg.sportsworldi.com/lib/google_analytics.js",
 "mindwerk.net/zaehlpixel.php?",
@@ -7220,6 +7220,7 @@
 "ngfiles.com/promos/",
 "ngpvan.com/v1/track/",
 "nhregister.com/413gkwmt/init.js",
+"niceincontact.com/logger-public",
 "nid.barrons.com/prod/sp/nid_sp.js",
 "nijiurachan.net/analytics/",
 "nike.com/assets/measure/data-capture/",
@@ -7484,6 +7485,7 @@
 "piknova.com/sponsor-images/",
 "piknova.com/sponsor?",
 "pimpandhost.com/mikakoki/",
+"pimpbunny.com/.bunny-shield/bd/bunnyprint.js",
 "pin-river.data.ea.com/pinevents",
 "ping.contactpigeon.com/bi/px/",
 "pinkmonkey.com/includes/right-ad-columns.html",
@@ -7637,6 +7639,7 @@
 "puntodebreak.com/themes/sami/js/optimized/add_event_analytics_clic_mdba.js",
 "pureinfotech.com/media/api/send",
 "purevpn.com/affiliates/",
+"purevpn.com/nm7sjdp/",
 "purpledotprice.com/api/v1/track",
 "pururin.to/assets/js/pop.js",
 "push.m.youku.com/collect-api/",
@@ -7668,6 +7671,7 @@
 "qq.com/stdlog",
 "qrplanet.com/mt/mt.php?",
 "qrz.com/ads/",
+"qscripts.s3.amazonaws.com/pscript.js",
 "quadpay.com/analytics/",
 "qualifioapp.com/egw/events",
 "qualzz.com/assets/trackingscript/webtracking.js",
@@ -8214,6 +8218,7 @@
 "spiral.world/events/",
 "spirit.com/kp4clsb5/init.js",
 "splunkcloud.com/services/collector/",
+"sportchek.ca/metrix/",
 "sportlemon24.com/img/301.jpg",
 "sportrecs.com/redirect/embed/",
 "sportskeeda.com/service-workers/helpers/google-analytics",
@@ -8314,6 +8319,7 @@
 "static.krone.at/wcm/donau/extern/anti_adblocker/check.js",
 "static.metro.co.uk/rta2/",
 "static.myshlf.us/affiliates/sms_aff_clicktrack-deciem.js",
+"static.newsbreak.com/business/tracking/nbpixel.js",
 "static.prd.datawars.io/static/promo/",
 "static.read.tools/stats.min.js",
 "static.rebelboost.com/tracking/",
@@ -8407,6 +8413,7 @@
 "streamtapeadblockuser.monster/stat/",
 "streamtapeadblockuser.xyz/stat/",
 "streamtheworld.com/imp?",
+"streamvsmov.com/api/embed-hit",
 "streeteasy.com/czdhf737/init.js",
 "streetsblog.org/api/session",
 "strike.fox.com/static/fnc/video/amazonbidder.js",
@@ -8448,6 +8455,7 @@
 "support.github.com/session/event",
 "support.github.com/session/user",
 "support.huawei.com/enterprisesearch/3rdparty/opensource/analytics/",
+"support.roku.com/api/1.0/uma",
 "surdotly.com/js/surly.min.js",
 "surfer.com/.api/admiral",
 "surfside.io/event/",
@@ -8526,6 +8534,7 @@
 "teamtailor.com/pageview",
 "teamviewer.com/api/log/",
 "tech426.com/pub/",
+"techbarrista.com/api/event",
 "techcommall.com/backpg/add_visit_log.cm",
 "technologynetworks.com/approvedguid/",
 "technolutions.net/ping?",
@@ -8742,6 +8751,7 @@
 "trwl1.com/ascripts/gcrt.js",
 "try.elevenlabs.io/pr/js",
 "trygravity.ai/ack?",
+"tsdrs.schwab.com/risk-collect/device/events",
 "tsmate.com/api/metrics",
 "tsphone.biz/pixelvoleur.jpg?",
 "tubedupe.com/js/td_track.js",
@@ -8768,6 +8778,7 @@
 "turkmenportal.com/images/uploads/banners/",
 "turtlecute.org/assets/partners/",
 "tvchosun.com/dhitlog/",
+"tvid.in/api/track",
 "tvid.in/log/",
 "tvmaze.com/stats/",
 "twc.net/device/ovp/logger?",
@@ -11831,6 +11842,7 @@
 ],
 "bestbuy.ca": [
 ".pencilAd_EE9DV",
+".superLeaderboard_dvejh",
 ".x-productListItem:has([data-automation=\"sponsoredProductLabel\"])",
 "[class^=\"sponsoredProdBoxGridArea\"]",
 "[id^=\"atwb-ninja-carousel\"]",
@@ -18008,6 +18020,9 @@
 "fbstreams.pm": [
 ".bg-light.bg-opacity-25"
 ],
+"fcportables.com": [
+".code-block"
+],
 "fctables.com": [
 ".box-width > .hidden-xs",
 "div[style^=\"background:#e3e3e3;position:fixed\"]"
@@ -18093,6 +18108,12 @@
 ],
 "file.io": [
 ".lw_ad"
+],
+"filecatchers.com": [
+".code-block"
+],
+"filecrypt.*": [
+".butt1ns :is(button, a):has(> svg):not(form *), :has(> [name=\"hidden_cnl_id\"]) :is(button, a):has(> svg):not(form *), [onclick*=\"/Link/\"], :has(> svg:is(.hghdsp, .hghspd, .hghsdp))"
 ],
 "filecrypt.cc": [
 "[onclick*=\"/linkonclick.com/\"]",
@@ -19037,6 +19058,9 @@
 "freegames.org": [
 "#gla"
 ],
+"freeicons.io": [
+".ad-div"
+],
 "freeiplookup.com": [
 "#offers",
 ".advertise"
@@ -19170,6 +19194,9 @@
 "ftw.usatoday.com": [
 "#ad--home-well-wrapper",
 ".gdcg-oplist"
+],
+"fuck-claude.vercel.app": [
+".sponsors"
 ],
 "fudge.jp": [
 ".ratio-wrapper"
@@ -21669,6 +21696,7 @@
 "igorslab.de": [
 "#extras > #single-sticky + div:has(img)",
 ".entry-content > a:has(> img):has(+ aside.ilab-ad-privacy-footer)",
+".entry-content > a:has(> img):not([href*=\"igorslab.de\"]):has(~ aside.ilab-ad-privacy-footer)",
 ".herald-sidebar",
 ".widget_custom_html:has(> .widget-title + .textwidget:empty)",
 "[data-igorslab-trackid]",
@@ -24752,7 +24780,10 @@
 "[style$=\"min-height: 250px;\"]"
 ],
 "manilatimes.net": [
-".article-body-content > .fixed-gray-color"
+".article-body-content > .fixed-gray-color",
+".full-ad",
+".square-ad",
+".styles_headerAd__8C4l4"
 ],
 "manisteenews.com": [
 "#modalOuter:has-text(Your Ad Blocker)",
@@ -28820,6 +28851,7 @@
 "#top"
 ],
 "phoronix.com": [
+"[name=\"phoronix_desktop_leaderboard_header\"]",
 "div[dir=\"auto\"][style]"
 ],
 "photofilters.com": [
@@ -32409,6 +32441,10 @@
 "div[class^=\"helper__AdContainer\"]",
 "div[data-ads-params]"
 ],
+"shiftdelete.net": [
+"#header-container",
+".sd-ad"
+],
 "shinyshiny.tv": [
 ".leaderboard"
 ],
@@ -33520,6 +33556,10 @@
 "steamcardexchange.net": [
 "#advertisement"
 ],
+"steamdb.info": [
+"#js-deals",
+"app-sale-events"
+],
 "steamdeckhq.com": [
 ".wp-block-spacer"
 ],
@@ -34209,6 +34249,14 @@
 "techaeris.com": [
 ".code-block"
 ],
+"techbarrista.com": [
+"#block-11",
+"#block-12",
+"#block-13",
+"#block-14",
+"#block-20",
+".techb-entity-placement"
+],
 "techbone.net": [
 ".mb-5.bg-light"
 ],
@@ -34892,6 +34940,9 @@
 "thecut.com": [
 ".ad"
 ],
+"thedaddy.li": [
+".site-ad"
+],
 "thedailybeast.com": [
 "#ad--pre-comments",
 "#header-ad__wrapper",
@@ -35574,6 +35625,9 @@
 ],
 "therep.co.za": [
 "img[width=\"300\"]"
+],
+"theretailbulletin.com": [
+"#leaderbar"
 ],
 "theretirementmanifesto.com": [
 "#text-15"
@@ -37901,6 +37955,10 @@
 "vipleague.pm": [
 ".bg-light.bg-opacity-25"
 ],
+"vipotv.com": [
+"#hide_vip:has(> .amazon-disclosure)",
+"#hide_vip:has(> a[href^=\"https://amzn.to/\"])"
+],
 "viprow.nu": [
 ".bg-light.bg-opacity-25"
 ],
@@ -40082,6 +40140,9 @@
 "zehrs.ca": [
 ".block-wrapper:has(.element-header__sponsoredLabel)"
 ],
+"zemail.me": [
+"div[wire\\:name=\"ad-banner\"]"
+],
 "zenradio.com": [
 ".sidewall-ad-component"
 ],
@@ -40499,7 +40560,6 @@
 "div[id^=\"gpt_ad_\"]",
 "div[id^=\"lazyad-\"]",
 "div[id^=\"mrec-leaderboard-\"]",
-"div[id^=\"optidigital-adslot\"]",
 "div[id^=\"rc-widget-\"]",
 "div[id^=\"st\"][style^=\"z-index: 999999999;\"]",
 "div[id^=\"sticky_ad_\"]",
@@ -56220,6 +56280,10 @@
 "sub_frame": true,
 "tp": true
 },
+"-120x600-": {
+"image": true,
+"sub_frame": true
+},
 "-160x600-": {
 "image": true,
 "sub_frame": true
@@ -59920,6 +59984,9 @@
 "allsportsflix.": {
 "main_frame": true
 },
+"altabold1.com": {
+"tp": true
+},
 "amazon.com/aan/": {
 "sub_frame": true
 },
@@ -60466,6 +60533,9 @@
 "e-goi.com": {
 "tp": true
 },
+"earlinessone.xyz": {
+"main_frame": true
+},
 "ebtrk1.com": {
 "tp": true
 },
@@ -60945,6 +61015,9 @@
 "metomic.io": {
 "tp": true
 },
+"metricsdirect.com": {
+"tp": true
+},
 "mialbj6.com": {
 "tp": true
 },
@@ -61205,9 +61278,6 @@
 "presearch.com/coupons": {
 "xmlhttprequest": true
 },
-"prfwhite.com": {
-"main_frame": true
-},
 "privacy.condenastdigital.com": {
 "tp": true
 },
@@ -61462,9 +61532,6 @@
 "sub_frame": true
 },
 "simpleanalytics.com": {
-"tp": true
-},
-"sinogamepeck.com": {
 "tp": true
 },
 "sitebooster.com/sb/wix/p?": {
@@ -61787,9 +61854,6 @@
 "vivociti.com/images/": {
 "tp": true
 },
-"vmmpxl.com": {
-"tp": true
-},
 "w3track.com/newtrk/": {
 "tp": true
 },
@@ -61848,6 +61912,9 @@
 "www.techpowerup.com/reviyuu/": {
 "image": true,
 "tp": false
+},
+"x-traceur.com": {
+"tp": true
 },
 "xhamster.com/api/": {
 "ping": true
@@ -62272,6 +62339,9 @@
 ],
 "://datacollector.": [
 "/event"
+],
+"://dd.": [
+"/tags.js"
 ],
 "://dwh-prod.": [
 "/de.npg/"
@@ -63085,6 +63155,9 @@
 ],
 "dailymotion.com": [
 "/log/"
+],
+"daophim.": [
+"/metrics/"
 ],
 "dartington.co.uk/": [
 "/weltpixel_ga4/js/weltpixel_ga4_gtm.js"
