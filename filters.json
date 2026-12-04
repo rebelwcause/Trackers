@@ -212,6 +212,7 @@
 ".jp/log.php?",
 ".jp/pv?",
 ".jp/static/js/track.js",
+".js?analyticscommon=",
 ".js?id=gtm-",
 ".js?id=ua",
 ".kijiji.ca/r/",
@@ -1065,6 +1066,7 @@
 "/cofinahits.js",
 "/cogi-etracker.js",
 "/cohesion-latest.min.js",
+"/cohesion-tpo.min.js",
 "/cohesion/xs2.html",
 "/coinhive.min.js",
 "/coinimp-cache/",
@@ -1356,6 +1358,7 @@
 "/dg/default/rest/",
 "/dg_measurement_protocol.js",
 "/dh-analytics-prod/",
+"/didomi-unblocker.min.js",
 "/didomi.js",
 "/diffuser.js",
 "/digital-data-enrichment.min.js",
@@ -2535,6 +2538,7 @@
 "/pixel.swf?",
 "/pixel.track",
 "/pixel/impression",
+"/pixel/ndp.js",
 "/pixel/nvrwe?",
 "/pixel/sbs?",
 "/pixel/view?",
@@ -3743,6 +3747,7 @@
 "/wp-js/analytics.js",
 "/wp-json/burst/v1/track/",
 "/wp-json/iawp/",
+"/wp-json/mc-jtt/v1/o",
 "/wp-json/pys-facebook/v1/event",
 "/wp-monero-miner-class.js",
 "/wp-monero-miner-util.min.js",
@@ -3960,7 +3965,6 @@
 "?action=statsjs&",
 "?action=track_visitor&",
 "?action=tracking_script",
-"?adspot_",
 "?advertiser_id=",
 "?event=impressions&",
 "?event=log&",
@@ -4514,6 +4518,7 @@
 "app.notipack.com/pixel-track?",
 "app.notipack.com/pixel/",
 "app.octaneai.com/get_analytics_engine/",
+"app.overcentric.com/api/events",
 "app.partnerboost.com/brand/track.2.0.min.js",
 "app.pep.work/api/analytics",
 "app.planhat.com/analytics/plantrack.min.js",
@@ -4686,7 +4691,6 @@
 "backend.academy.cs.cmu.edu/api/v0/event/",
 "backend.alia-cloudflare.com/launcher/events/",
 "backend.alia-cloudflare.com/user/events",
-"backend.alia-prod.com/launcher/events/",
 "backend.leadconnectorhq.com/attribution_service/",
 "backend.leadconnectorhq.com/forms/form-survey-event",
 "backend.verbolia.com/content/js/velw.min.js",
@@ -4984,6 +4988,7 @@
 "cdn-ds.com/analytics/",
 "cdn-js.xyz/code?",
 "cdn-staging.delivr.ai/pixels/",
+"cdn-te.e-goi.com/egoimmerce.js",
 "cdn.2way.app/prod2/tracking.js",
 "cdn.abcotvs.net/abcotv/assets/news/global/js/analytics/videoheartbeat.min.js",
 "cdn.activity.smart-bdash.com/tag-manager/bd-ilprod/btm.js",
@@ -5013,6 +5018,7 @@
 "cdn.fonts.net/t/1.css?",
 "cdn.fugu-it.com/web/script.js",
 "cdn.gamedock.io/gamedock-web-tracker/",
+"cdn.gff.network/rum.js",
 "cdn.gifs.com/scripts/analytics.min.js",
 "cdn.gravitec.media/track.min.js",
 "cdn.headlinesplus.com/tcm-widget.js",
@@ -5037,6 +5043,8 @@
 "cdn.r10.net/modern/js/assets.js",
 "cdn.reverso.net/ramjs/",
 "cdn.reverso.net/rumjs/",
+"cdn.rvohealth.com/cohesion/",
+"cdn.rvohealth.com/preamp/api/v1/decisions",
 "cdn.saracoglumedya.com/private/panel/api/collect.php",
 "cdn.saracoglumedya.com/private/panel/api/olcum.php",
 "cdn.signalfx.com/o11y-gdi-rum/",
@@ -5330,6 +5338,7 @@
 "convert.guru/pageview",
 "convert2mp3.club/dr/",
 "cookiechimp.com/api/v1/visitors",
+"cookies-data.onetrust.io/cfw/cmp/v1/session",
 "cookpad.com/fqtaw5et/init.js",
 "coolors.co/ajax/get-ads",
 "copilot.com/events",
@@ -6035,6 +6044,8 @@
 "gayguide.travel/scripts/images.js",
 "gaysuperman.com/analytics.js",
 "gaysuperman.com/stats.gif",
+"gayxnow.com/player/stats/?embed=",
+"gayxnow.com/static/js/vxg-cwv-rum.js",
 "gazetevatan.com/d/generic-counter.asp",
 "gazetevatan.com/d/j/analytics.min.js",
 "gazisoft.com/alexa/",
@@ -6390,6 +6401,7 @@
 "imdb.com/api/_ajax/metrics/",
 "imdb.com/tr/?",
 "imdb.com/twilight/?",
+"imeicheck.com/front/js/analytics-core.min.js",
 "imf.org/assets/imf/js/socialscript.js",
 "img-static.com/cerise.gif?",
 "img.eduwill.net/eduwill/live/js/common/formatomo.js",
@@ -6455,6 +6467,7 @@
 "inews.co.uk/rta2/",
 "inews.name/top.php",
 "infibeam.com/affiliate/",
+"infinitybuilds.gg/s/pcyy/sdk.js",
 "infinityscans.net/api/collect",
 "influ2.com/tracker?",
 "infobae.com/metrics/",
@@ -6732,6 +6745,8 @@
 "leakgallery.com/api/lg/",
 "ledevoir.com/js/analytics/",
 "ledevoir.com/js/pianoanalyticstags.js",
+"leeapk.com/cdn-cgi/speculation",
+"leeapk.com/cdn-cgi/trace",
 "leetcode.com/api/banner/qd-submission-banner/",
 "legacy.com/globalscripts/tracking/",
 "lego.com/api/dl-event-ingest",
@@ -7140,6 +7155,7 @@
 "navattic.com/api/events/",
 "naver.com/mcollector/",
 "naver.net/wcslog.js",
+"navi.rvohealth.com/rum?",
 "navismithapis-cdn.com/js/tracking.js",
 "navlink.com/__utmala.js",
 "navyrecognition.com/images/stories/customer/",
@@ -7313,6 +7329,8 @@
 "onetwotrip.com/_api_misc/kismx/e",
 "onetwotrip.com/_avia/statistics/",
 "online-partners.lenta.com/api/tracker/sdk.js",
+"online-serial.com/events",
+"online-serial.com/stat",
 "online.hentai-share.me/templates/anime-share2/js/liveinternet.js",
 "online.hentai-share.me/templates/anime-share2/js/metrika.js",
 "online.marketing/a.js",
@@ -7335,6 +7353,7 @@
 "op.szlcsc.com/getfloatadvertising?callback=",
 "open-s.alibaba.com/openservice/userbehaviorproductviewservice",
 "openapi.tv.zum.com/logs/ad/",
+"openapk.net/assets/affiliate-units.js",
 "openapk.net/include/affiliate-units.js",
 "openart.ai/4vu8/",
 "opencart.com/application/view/image/banner/",
@@ -7551,6 +7570,7 @@
 "polarbyte.com/scripts/latest/reach/pb-reach.iife.min.js",
 "polarbyte.com/scripts/latest/survey/pb-survey.iife.min.js",
 "politico.com/resource/assets/js.min/video-tracking.",
+"polybuzz.ai/api/point/report/v2",
 "pons.com/assets/javascripts/modules-min/ad-utilities_",
 "pons.com/assets/javascripts/modules-min/idm-ads_",
 "poocloud.in/api/event",
@@ -7791,6 +7811,7 @@
 "remarkable.com/api/proxy/marker",
 "rent.com/api/analytics",
 "rentalcars.com/partners/",
+"rentecdirect.com/lib/rentec/analytics",
 "replayapp.io/collect/",
 "replit.app/tap/",
 "replyat.com/gadgetpagecounter.asp?",
@@ -7863,6 +7884,7 @@
 "run.app/events-receiver/get-web-event",
 "run.app/events?cee=",
 "run.app/metrics/",
+"run.app/tag.js",
 "run.app/track.js",
 "runtime.fivem.net/counts.json",
 "ruslab.net/a/p.js",
@@ -8286,7 +8308,10 @@
 "startpage.com/sp/dplpxs?",
 "startpage.com/sp/elp",
 "startpage.com/sp/jst",
+"startuphub.ai/api/ads/",
+"startuphub.ai/api/discover/track",
 "startuphub.ai/api/promotions",
+"startuphub.ai/api/track/",
 "starzplay.com/resources/js/analytics.js",
 "stat.i3.dmm.com/plus/tracking.js",
 "stat.tildaapi.com/event/",
@@ -8433,6 +8458,7 @@
 "stubhub.com/a/icph",
 "studio-api.prod.suno.com/api/statsig/",
 "studocu.com/27m703hm/init.js",
+"stuff.co.nz/otel/",
 "stuff.co.nz/static/adnostic/",
 "stuff.co.nz/static/stuff-adfliction/",
 "stylitics.com/api/engagements",
@@ -8526,6 +8552,8 @@
 "target.com/consumers/v1/ttms/events?",
 "target.com/rum_analytics/",
 "target.com/telemetry_data/",
+"tarnkappe.info/businessads.js",
+"tarnkappe.info/matabc.js",
 "tashanmp3.com/api/pops/",
 "tatadigital.com/analytics-engine/",
 "tatilbudur.com/q8rlk3/",
@@ -8546,6 +8574,7 @@
 "teenage.engineering/_api/mw/track/",
 "teenporn.ws/zaq/cron.php",
 "teknolojituru.com/api/tracking",
+"telegram.org/pxl",
 "tellerreport.com/react/pixel",
 "teluguwebsite.com/ce.jpg",
 "teluguwebsite.com/dhal.jpg",
@@ -10633,6 +10662,9 @@
 "ans.org": [
 ".ad"
 ],
+"ansembed.net": [
+"[id^=\"uix_\"]"
+],
 "antiguanewsroom.com": [
 ".td-a-rec",
 ".td-ss-main-sidebar",
@@ -12471,6 +12503,8 @@
 "booking.com": [
 ".js_sr_persuation_msg",
 ".sr-motivate-messages",
+"[data-results-container] > [role=\"listitem\"]:has([data-testid=\"webcore-carousel\"])",
+"div[data-testid=\"property-card\"]:has(a[data-testid=\"title-link\"]:is([href*=\"nad_cpc=\"],[href*=\"nad_track=\"],[href*=\"nad_placement=\"],[href*=\"n%61d_id=\"]))",
 "div[data-testid=\"property-card\"]:has(a[href*=\"nad_id=\"])",
 "div[data-testid=\"property-card\"]:has(div[data-testid=\"new-ad-design-badge\"])"
 ],
@@ -13826,6 +13860,7 @@
 "chromewebstore.google.com": [
 "[aria-label=\"Info\"]:has-text(Switch to Chrome)",
 "[role=\"dialog\"][aria-labelledby=\"promo-header\"]",
+"div[jscontroller]:has(> div > div > div > button[aria-label*=\"Switch to Chrome\"])",
 "div[jscontroller]:has-text(Install Chrome)"
 ],
 "chron.com": [
@@ -15906,7 +15941,8 @@
 ],
 "dermnetnz.org": [
 ".advert",
-".advertisement__wrap"
+".advertisement__wrap",
+".trendMD"
 ],
 "dermstore.com": [
 ".integration-sponsored-ads-pdp-container",
@@ -17085,6 +17121,7 @@
 ".advert"
 ],
 "emag.*": [
+".card-item:has(.card-v2-badge-cmp > span.hidden)",
 ".card-item:has(a[href*=\"ref=sponsored_products\"])",
 ".card-item[data-aid]",
 ".card-item[data-url=\"ref=sponsored_\"]",
@@ -17587,6 +17624,9 @@
 ],
 "evreporter.com": [
 ".widget_media_image:not(:has(a[href^=\"https://evreporter.com/\"]))"
+],
+"evsandbeyond.co.nz": [
+".evsb-sponsors"
 ],
 "evtech.news": [
 ".article-ad-widget",
@@ -19153,6 +19193,7 @@
 ".zone-el"
 ],
 "friday.kodansha.co.jp": [
+"#main-contents > section[class$=\"_recommended\"]",
 "div[class^=\"common_mobileInner\"] > section:has(> div[style=\"margin-top:20px\"] > #taboola-below-article-thumbnails-sp)",
 "div[class^=\"detail_photoSelection\"]"
 ],
@@ -24633,7 +24674,10 @@
 ".adtech-desktop",
 ".hotDeals",
 ".hotelTileDt:has(.icSponsored)",
-"li:has(> [class=\"cardInteractive\"] img[src*=\"sponsoredtag\"])"
+".packageDetails > div:has(> .lv3SectionWrapper > [data-testid=\"holAdtech\"])",
+"[data-card-variant] a[href*=\"/hotel-details\"]:has(img[src*=\"/sponsoredtag.\"])",
+"li:has(> [class=\"cardInteractive\"] img[src*=\"sponsoredtag\"])",
+"li:has(> [role=\"button\"] > [data-testid=\"hotel-card-shell\"] img[src*=\"/sponsoredtag.\"])"
 ],
 "maketecheasier.com": [
 ".header-widget"
@@ -27764,7 +27808,8 @@
 ".nyp-s2n-wrapper",
 ".recirc",
 ".single__outbrain",
-".widget_nypost_dfp_ad_widget"
+".widget_nypost_dfp_ad_widget",
+"[data-ad-target]"
 ],
 "nysun.com": [
 ".mr-\\[-50vw\\]"
@@ -28113,6 +28158,9 @@
 "div[class=\"relative flex max-md:order-3\"]:has(a[href=\"/advertise\"])",
 "div[class=\"relative flex\"]:has(a[href=\"/advertise\"])"
 ],
+"openapk.net": [
+".oa-ad"
+],
 "openguessr.com": [
 ".bottomFooterAds"
 ],
@@ -28347,7 +28395,8 @@
 ".billboard-ad",
 ".billboard-overlay",
 ".featured-image__wrapper > .nyp-video-player",
-".recirc"
+".recirc",
+"[data-ad-target]"
 ],
 "pahe.ink": [
 "[href^=\"https://theshorten.net/\"]",
@@ -28981,6 +29030,7 @@
 ],
 "pinterest.com": [
 "[data-grid-item=\"true\"]:has([data-test-id=\"pinrep-footer\"] a[rel=\"nofollow\"])",
+"[role=\"listitem\"]:has(.box_k[class^=\"box_k margin\"] + [class^=\"box_k margin\"] span[style=\"color: var(--sema-color-text-subtle);\"])",
 "a[href*=\"&epik=\"]"
 ],
 "pintprice.com": [
@@ -32740,7 +32790,8 @@
 ],
 "smailpro.com": [
 ".ads-sidebar-right",
-"[x-data=\"buysellads()\"]"
+"[x-data=\"buysellads()\"]",
+"div[data-partner=\"accszone\"]"
 ],
 "small-screen.co.uk": [
 ".code-block",
@@ -34055,6 +34106,9 @@
 "symbl.cc": [
 ".ad-incontent-rectangle"
 ],
+"synthanatomy.com": [
+".widget_block"
+],
 "syracuse.com": [
 "#below-toprail",
 ".ad",
@@ -35217,6 +35271,10 @@
 "[class*=\"-ad-\"]:not(#inside_post_content_ad_1_before)",
 "section:has(> .to-be-async-loaded-ad)",
 "section:has(> [class*=\"level_ad\"])"
+],
+"thehawk.in": [
+".hawk-inline-ad-render",
+".hk-adwrap"
 ],
 "thehealthy.com": [
 "#ads-container-single",
@@ -38061,6 +38119,9 @@
 "vpforums.org": [
 "#master1",
 "td[align=\"center\"][style=\"padding: 0px;\"]"
+],
+"vpnjantit.com": [
+"#evo-corner"
 ],
 "vpnmentor.com": [
 ".side-top-vendors-wrap"
@@ -59972,6 +60033,9 @@
 "advertisoo.com": {
 "main_frame": true
 },
+"aimging.com": {
+"main_frame": true
+},
 "akstat.com": {
 "tp": true
 },
@@ -61249,10 +61313,6 @@
 "script": true,
 "tp": true
 },
-"player.globalsun.io/player/videojs-contrib-ads": {
-"script": true,
-"tp": true
-},
 "podbex.com": {
 "main_frame": true
 },
@@ -61854,6 +61914,9 @@
 "vivociti.com/images/": {
 "tp": true
 },
+"vmmpxl.com": {
+"tp": true
+},
 "w3track.com/newtrk/": {
 "tp": true
 },
@@ -61872,6 +61935,9 @@
 },
 "webflowmetrics.com": {
 "tp": true
+},
+"webtoonguide.com/ko/api-v2/tracking/": {
+"xmlhttprequest": true
 },
 "webtutoriaux.com/services/compteur-visiteurs/index.php?": {
 "tp": true
@@ -62751,6 +62817,9 @@
 ],
 "basspro.com/": [
 "/track?"
+],
+"basspro.com/api/": [
+"/analytics/"
 ],
 "beehiiv.com": [
 "/ad_network/"
@@ -64445,6 +64514,9 @@
 ],
 "soundcloud.com/v": [
 "/events"
+],
+"southwindairlines.com/": [
+"/app.dto.telemetry."
 ],
 "sp.fanatical.com/i?cd_c=": [
 "&aid="
