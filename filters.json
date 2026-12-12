@@ -430,6 +430,9 @@
 "/__utm.js",
 "/__wsm.gif",
 "/_ajax/tebilisim.php?",
+"/_analytics/api/send",
+"/_analytics/event",
+"/_analytics/script.js",
 "/_assets/oply/public/",
 "/_cpix/art",
 "/_ga?send&",
@@ -475,6 +478,8 @@
 "/activity.gif?",
 "/ad--unit.htm",
 "/ad-provider.js",
+"/ad-shield/e/",
+"/ad-shiele/e/",
 "/ad/pagehits.",
 "/ad?count=",
 "/ad_pos=",
@@ -2235,6 +2240,7 @@
 "/metatraffic/track.asp?",
 "/metric/?mid=",
 "/metric/?wid=",
+"/metric/collector",
 "/metrica/sp.js",
 "/metricool.js",
 "/metrics-backend/",
@@ -2864,7 +2870,7 @@
 "/screencount?vcid=",
 "/scribd_events?",
 "/script.outbound-links.js",
-"/script.outbound-links.pageview-props.revenue.js",
+"/script.outbound-links.pageview-props.",
 "/script.tagged-events.js",
 "/script/pixel.js",
 "/scriptanalytics.js",
@@ -2972,6 +2978,7 @@
 "/showhits.php?",
 "/shreddit/perfmetrics",
 "/si-tracking.",
+"/sig/1?domain=",
 "/silveregg/js/cookie_lib.js",
 "/simple-cookies_for_hu.js",
 "/simple_reach.js",
@@ -4422,6 +4429,7 @@
 "api.github.com/_private/browser/rum?",
 "api.gleap.io/sessions/ping",
 "api.globalbunjang.com/api/log/",
+"api.growi.io/api/v1/visits",
 "api.headliner.link/api/v1/b/receive",
 "api.heikeji.me/api/logs/check",
 "api.helloextend.com/mintsight",
@@ -4474,6 +4482,7 @@
 "api.userstyles.org/tic/stats",
 "api.usestoryteller.com/api/app/activity/recordactivity?",
 "api.useunloq.com/event_management/",
+"api.vacationrenter.com/tracking/",
 "api.vaile.ai/api/track",
 "api.videowise.com/tracking/",
 "api.viqeo.tv/v1/data/track?npvid=",
@@ -5061,7 +5070,6 @@
 "cdn.speakup.ai/cookie-sync.js",
 "cdn.sphlabs.com/suid/",
 "cdn.stamped.io/cdn/images/pixel.png",
-"cdn.statically.io/gh/ad-shield/",
 "cdn.statically.io/gh/opcdn/analytics/main/script.js",
 "cdn.staticmember.com/wtp/common/scripts/google-tagmanager-min.js",
 "cdn.super.com/remote-event-registry.json",
@@ -5700,7 +5708,9 @@
 "eldorado.gg/white-house/white_house_script_data_",
 "electricbikes.com/api/ad-impressions",
 "electricbikes.com/api/ad-stats",
+"electroverse.com/api/z",
 "electroverse.com/view/insights/script.js",
+"electroverse.com/view/speed-insights/script.js",
 "elements.video/tr/",
 "eletrogate.com/_events/",
 "elevenlabs.io/hog/",
@@ -6002,6 +6012,7 @@
 "futureparty.com/nectar_analytics",
 "futureparty.com/page_view",
 "futureplc.com/push_metrics/",
+"futureplc.engineering/v1/get-user-campaigns",
 "futuresite.register.com/us?",
 "fw.tv/embed/impressions",
 "g-scale.org/scripts/eventlog.js",
@@ -6680,6 +6691,7 @@
 "kimonix.com/analytics/",
 "kinja.com/api/analytics/",
 "kio.ac/analytics/",
+"kissandfly.com/benu/",
 "kissanimes.net/zenny/",
 "kissasians.org/banners/",
 "kisscartoon.sh/api/pop.php",
@@ -8009,6 +8021,7 @@
 "sdk.mdznconnect.com/data-collector/",
 "seaart.ai/log/",
 "seafood.media/fis/shared/banner.asp?",
+"search-api.fie.future.net.uk/send_metrics",
 "search.brave.com/api/ads/",
 "search.brave.com/serp/v1/static/serp-js/paid/",
 "search.brave.com/serp/v1/static/serp-js/shopping/",
@@ -8343,6 +8356,7 @@
 "starzplay.com/resources/js/analytics.js",
 "stat.i3.dmm.com/plus/tracking.js",
 "stat.tildaapi.com/event/",
+"static-assets.vinted.com/datadome/",
 "static-cdn.arte.tv/static/analytics/",
 "static-cl.xhcdn.com/js/track.min.js",
 "static-lvlt.xhcdn.com/js/track.min.js",
@@ -8588,6 +8602,7 @@
 "tatilbudur.com/q8rlk3/",
 "tcafe21.com/plugin/perf/",
 "tcloudbase.com/access?",
+"tdum.alibaba.com/dss.js",
 "teamtailor.com/pageview",
 "teamviewer.com/api/log/",
 "tech426.com/pub/",
@@ -8950,6 +8965,7 @@
 "uxmatters.com/images/sponsors/",
 "v3cars.com/load-ads.php",
 "va.tawk.to/log",
+"vacationrenter.com/cdl1/",
 "vagrantup.com/api/auth/_log",
 "validate.onecount.net/js/v_sb.js",
 "validate.onecount.net/onecount/automation/a.php?__cuuid=",
@@ -9446,6 +9462,9 @@
 "13newsnow.com": [
 ".ad"
 ],
+"13wham.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "13wmaz.com": [
 ".ad"
 ],
@@ -9477,6 +9496,9 @@
 ],
 "1v1.lol": [
 ".ads"
+],
+"22thepoint.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "247checkers.com": [
 "#feature-ad-holder"
@@ -9759,10 +9781,22 @@
 ".leaderboard2",
 ".nav.sticky {top:0px;}"
 ],
+"abc3340.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"abc45.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"abc6onyourside.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "abc7.com": [
 ".StickyAdWrapper",
 ".leaderboard2",
 ".nav.sticky {top:0px;}"
+],
+"abc7amarillo.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "abc7chicago.com": [
 ".StickyAdWrapper",
@@ -9789,7 +9823,8 @@
 ".navigation--has-subnav {top:0;}"
 ],
 "abcnews4.com": [
-"div[class*=\"MidArticleAdUnit_\"]"
+"div[class*=\"MidArticleAdUnit_\"]",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "abcotvs.net": [
 ".nav.sticky {top:0px;}"
@@ -11020,6 +11055,9 @@
 ".bsac"
 ],
 "arynews.tv": [
+".add-inner",
+".leaderboard-ad-container",
+".sidebar-ad",
 ".tdi_103"
 ],
 "as.com": [
@@ -11568,6 +11606,9 @@
 ],
 "bakercityherald.com": [
 ".one_by_one_group"
+],
+"bakersfieldnow.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "baking-forums.com": [
 "div.message--post.message"
@@ -13469,11 +13510,26 @@
 "#sidetilewidth",
 "aside > center"
 ],
+"cbs12.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "cbs19.tv": [
 ".ad"
 ],
+"cbs2iowa.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cbs4local.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cbs6albany.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "cbs8.com": [
 ".ad-container"
+],
+"cbsaustin.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "cbsnews.com": [
 "#taboola-around-the-web-video-door"
@@ -13700,6 +13756,9 @@
 "#banner-header",
 ".midcontent",
 ".parallax-breakout"
+],
+"chattanoogacw.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "chaussures.fr": [
 ".product-item:has(.sponsored-label)",
@@ -14265,6 +14324,9 @@
 "img[alt=\"Radxa ROCK 5C (Lite) SBC with Rockchip RK3588 / RK3582 SoC\"]",
 "img[alt=\"Rockchip RK3568/RK3588 and Intel x86 SBCs\"]"
 ],
+"cnycentral.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "coachhuey.com": [
 "a[href^=\"https://www.hudl.com\"]"
 ],
@@ -14754,7 +14816,10 @@
 ".banner"
 ],
 "cosmeticsbusiness.com": [
-".ads"
+".a1vert",
+".a1vert-inner",
+".ads",
+".modal-overlay"
 ],
 "cosmopolitan.in": [
 ".adMainWrp",
@@ -15249,6 +15314,48 @@
 "cvs.com": [
 ".stencil-criteo-shelf",
 "cvs-shop-product-shelf-container[shelf-type*=\"criteoType\"]"
+],
+"cw14online.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cw18milwaukee.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cw23tv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cw34.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cw35.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cw9tv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cwalbany.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cwbaltimore.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cwcentralpa.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cwcincinnati.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cwcolumbus.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cwlasvegas.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cwomaha.tv": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"cwtreasurevalley.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "cyberchef.org": [
 "#workspace-wrapper > [id][style*=\"height\"] {height: 100% !important}"
@@ -15745,6 +15852,9 @@
 "dayspring.com": [
 ".loading-mask"
 ],
+"dayton247now.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "daytondailynews.com": [
 ".arc_ad"
 ],
@@ -15881,6 +15991,9 @@
 ".ad-block-layer",
 ".banner",
 "iframe[src=\"javascript:'';\"]"
+],
+"delfi.lt": [
+".banner--square"
 ],
 "delicious.com.au": [
 ".news-video",
@@ -17151,6 +17264,7 @@
 "emag.*": [
 ".card-item:has(.card-v2-badge-cmp > span.hidden)",
 ".card-item:has(> .card-v2 .card-v2-badge-cmp > span.d-none)",
+".card-item:has([data-dsa-a])",
 ".card-item:has(a[href*=\"ref=sponsored_products\"])",
 ".card-item[data-aid]",
 ".card-item[data-url=\"ref=sponsored_\"]",
@@ -17207,7 +17321,9 @@
 "#adz-header"
 ],
 "empireonline.com": [
-".advertWrapper_billboard__npTvz",
+".adContainer--inline",
+".advertWrapper-module-scss-module__d8UN5a__billboard",
+".article-module-scss-module__5a0vDq__billboard",
 ".article_adContainer--filled__vtAYe",
 ".article_billboard__X_edx"
 ],
@@ -17600,6 +17716,9 @@
 ],
 "eveningnews24.co.uk": [
 ".advert"
+],
+"eventbrite.com": [
+"div[class*=\"__feedCardCell\"]:has([class*=\"EventCardPromoted\"])"
 ],
 "eventcinemas.co.nz": [
 ".ads"
@@ -18963,12 +19082,21 @@
 ".ad-container",
 ".vendor-unit"
 ],
+"fox17.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "fox23.com": [
 ".arcad_feature"
+],
+"fox23maine.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "fox26houston.com": [
 ".ad-container",
 ".vendor-unit"
+],
+"fox28savannah.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "fox29.com": [
 ".ad-container",
@@ -18986,9 +19114,27 @@
 ".ad-container",
 ".vendor-unit"
 ],
+"fox38corpuschristi.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"fox42kptm.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"fox47.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"fox49.tv": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"fox4beaumont.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "fox4news.com": [
 ".ad-container",
 ".vendor-unit"
+],
+"fox56.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "fox5atlanta.com": [
 ".ad-container",
@@ -19014,18 +19160,33 @@
 ".ad-container",
 ".vendor-unit"
 ],
+"foxbaltimore.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "foxbusiness.com": [
 ".ad",
 ".ad-container",
 ".advert-txt",
 ".vendor-unit"
 ],
+"foxchattanooga.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "foxcincinnati.com": [
 "a[href^=\"https://www.safeauto.com\"]"
+],
+"foxillinois.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"foxkansas.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "foxla.com": [
 ".ad-container",
 ".vendor-unit"
+],
+"foxnebraska.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "foxnews.com": [
 ".ad",
@@ -19035,6 +19196,18 @@
 ".sticky-pre-header-inner",
 ".vendor-unit",
 "article[class|=\"article story\"]:has(.sponsored-by)"
+],
+"foxreno.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"foxrichmond.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"foxrochester.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"foxsanantonio.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "foxsports.com": [
 ".fwAdContainer"
@@ -19573,6 +19746,7 @@
 ".fandom-ad-wrapper"
 ],
 "gamesradar.com": [
+".bf-banner",
 ".dfp-leaderboard-container",
 ".in-article",
 ".jwplayer__widthsetter",
@@ -20393,7 +20567,8 @@
 ],
 "graziadaily.co.uk": [
 ".adContainer--inline",
-".advertWrapper_billboard__npTvz",
+".advertWrapper-module-scss-module__d8UN5a__billboard",
+".article-module-scss-module__5a0vDq__billboard",
 ".article_adContainer__qr_Hd"
 ],
 "greasyfork.org": [
@@ -21704,6 +21879,9 @@
 ".carbon-card-ad__loader",
 ".top-banner"
 ],
+"idahonews.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "idahostatesman.com": [
 ".zone",
 ".zone-el"
@@ -22028,6 +22206,11 @@
 ".elementor-widget-image > .elementor-widget-container:has(a:not([href^=\"https://indianmasterminds.com/\"])[target=\"_blank\"])",
 ".ftrstkyad"
 ],
+"indianweekender.co.nz": [
+".ads",
+".ads_section",
+".iw-ad-image"
+],
 "indiatimes.com": [
 "#adslot_wrapper",
 "#custom_ad_wrapper_0",
@@ -22239,6 +22422,9 @@
 ],
 "insta-stories-viewer.com": [
 ".context"
+],
+"instacart.*": [
+"div:has(> [data-content-wrapper] a > picture > img[src*=\"display.instacart.com\"][alt*=\"Sponsored\"])"
 ],
 "instacart.com": [
 ".image-banner-a-9l2sjs",
@@ -22980,9 +23166,13 @@
 ".pt-0",
 ".sticky--bottom"
 ],
+"katu.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "katv.com": [
 ".index-module_adAfterContent__1cww",
-".style_medTopAdsWrapper__rd6bz"
+".style_medTopAdsWrapper__rd6bz",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "kaufland.*": [
 ".exp-vision__ext-wrapper--spad",
@@ -23021,7 +23211,8 @@
 ".g"
 ],
 "kcby.com": [
-".sd-container"
+".sd-container",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "kcentv.com": [
 ".ad"
@@ -23038,6 +23229,9 @@
 ".kdnug-in-content-1",
 ".kdnug-med-rectangle-ros",
 ".kdnug-med-rectangle-ros-sidebar-2"
+],
+"kdsm17.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "keepingbackyardbees.com": [
 ".jumbo-ad"
@@ -23078,6 +23272,9 @@
 ".ad-kenyans",
 ".ad-kenyans-wrapper"
 ],
+"keprtv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "keqingmains.com": [
 ".custom-html-widget",
 "[href^=\"https://lootbar.gg/\"]",
@@ -23099,7 +23296,11 @@
 ".background-link-right"
 ],
 "kfdm.com": [
-".style_medTopAdsWrapper__rd6bz"
+".style_medTopAdsWrapper__rd6bz",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"kfoxtv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "kgw.com": [
 ".ad"
@@ -23126,6 +23327,9 @@
 "khou.com": [
 ".ad",
 ".ad-container"
+],
+"khqa.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "kickassanime.*": [
 "#upgrade_pop"
@@ -23170,6 +23374,9 @@
 ],
 "killerdirectory.com": [
 ".bannergroup"
+],
+"kimatv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "king5.com": [
 ".ad"
@@ -23301,9 +23508,15 @@
 "[class]:has(>[data-type])",
 "[data-testid=\"ad-label\"]"
 ],
+"kmph.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "kmplayer.com": [
 ".dim-layer",
 ".r_banner"
+],
+"kmyu.tv": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "kmzu.com": [
 ".sticky-footer-promo-container"
@@ -23325,6 +23538,9 @@
 ],
 "kob.com": [
 "#Header_1"
+],
+"kocb.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "koco.com": [
 "[class]:has(>[data-type])",
@@ -23376,7 +23592,8 @@
 "#taboolaContainerWrapper_0",
 ".index-module_featuredVideosWhiteWrapper__kfND",
 ".style_medTopAdsWrapper__rd6bz",
-"a[href*=\"/sponsored/\"]"
+"a[href*=\"/sponsored/\"]",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "kompass.com": [
 ".megaBanner",
@@ -23428,6 +23645,9 @@
 "kpbs.org": [
 ".sponsor"
 ],
+"kpic.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "kpopping.com": [
 ".advertise"
 ],
@@ -23440,6 +23660,12 @@
 ],
 "krakenfiles.com": [
 ".myadbox"
+],
+"krcgtv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"krcrtv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "krdo.com": [
 "#hp_promobox"
@@ -23502,14 +23728,24 @@
 ".vc_wp_text"
 ],
 "ktul.com": [
-".style_medTopAdsWrapper__rd6bz"
+".style_medTopAdsWrapper__rd6bz",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "ktvb.com": [
 ".ad"
 ],
+"ktvl.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"ktvo.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "ktvu.com": [
 ".ad-container",
 ".vendor-unit"
+],
+"ktxs.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "kueez.com": [
 ".nya-slot"
@@ -23520,6 +23756,12 @@
 "kundeavisogtilbud.no": [
 ".anchor-wrapper"
 ],
+"kunptv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"kunwtv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "kupondo.com": [
 ".entry-content > .row"
 ],
@@ -23529,6 +23771,12 @@
 ],
 "kuruma-news.jp": [
 ".recommend-container"
+],
+"kutv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"kval.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "kveller.com": [
 ".header-bottom"
@@ -23572,6 +23820,11 @@
 ],
 "lakelandtoday.ca": [
 "#leaderboard-container"
+],
+"lamag.com": [
+"#genesis-sidebar-primary",
+".has-lg-margin-bottom:has(.mai-ad-unit)",
+".mai-ad-video"
 ],
 "lambgoat.com": [
 "#pwDeskLbAtf-container"
@@ -24359,6 +24612,12 @@
 ".box--top-wide",
 ".floatingWrapper",
 ".topWrapper"
+],
+"local12.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"local21news.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "localgovernmentlawyer.co.uk": [
 "#gk-mainbody-top",
@@ -25509,6 +25768,9 @@
 ".z1006.fix",
 "body:style(overflow: auto !important;)"
 ],
+"midmichigannow.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "midweekherald.co.uk": [
 ".advert"
 ],
@@ -26406,6 +26668,9 @@
 ".code-block",
 ".td-a-rec"
 ],
+"mycbs4.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "mycolumbuspower.com": [
 "img[width=\"300\"]"
 ],
@@ -26442,6 +26707,9 @@
 ],
 "myfoodbook.com.au": [
 ".slick--optionset--mfb-banners"
+],
+"myfox28columbus.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "myfox8.com": [
 ".ad"
@@ -26500,10 +26768,16 @@
 "mymotherlode.com": [
 ".code-block"
 ],
+"mynbc15.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "mynbc5.com": [
 ".listing-page-ad",
 "[class]:has(>[data-type])",
 "[data-testid=\"ad-label\"]"
+],
+"mynews4.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "mynorthwest.com": [
 ".pagebreak",
@@ -26524,6 +26798,9 @@
 "mypunepulse.com": [
 ".n2-padding",
 ".widget_smartslider3"
+],
+"myrdctv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "myreadingmanga.info": [
 "[href*=\"bit.ly/\"]"
@@ -26567,6 +26844,30 @@
 ],
 "mytuner-radio.com": [
 "#move-ad"
+],
+"mytv30web.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"mytvbaltimore.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"mytvbuffalo.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"mytvcharleston.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"mytvdayton.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"mytvrichmond.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"mytvwichita.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"mytvz.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "myutils.me": [
 "div[aria-label=\"Advertisement\"]"
@@ -26770,9 +27071,18 @@
 "nbc.na": [
 ".ads"
 ],
+"nbc16.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"nbc24.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "nbcbayarea.com": [
 ".home-module_ad",
 ".promo"
+],
+"nbcmontana.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "nbcnews.com": [
 ".ad-container"
@@ -26828,6 +27138,9 @@
 ],
 "neatorama.com": [
 "#FreeStarVideoAdContainer"
+],
+"nebraska.tv": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "nederland.fm": [
 "#bannerbg",
@@ -26932,6 +27245,9 @@
 ],
 "netwerk24.com": [
 ".love2meet"
+],
+"nevadasportsnet.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "new-kissanime.me": [
 "#CvBNILUxis"
@@ -27158,9 +27474,15 @@
 ".stream-item",
 ".stream-item-widget-content"
 ],
+"news3lv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "news4jax.com": [
 ".floatingWrapper",
 ".topWrapper"
+],
+"news4sanantonio.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "news9.com": [
 ".Page-footer-Ad-overlay",
@@ -27182,6 +27504,12 @@
 ],
 "newscentermaine.com": [
 ".ad"
+],
+"newschannel20.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"newschannel9.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "newscientist.com": [
 ".Outbrain",
@@ -27508,6 +27836,9 @@
 "nintendoworldreport.com": [
 "#hAd"
 ],
+"nishinippon.co.jp": [
+"main > div > div.contents ~ div.grid:has(> #taboola-below-home-thumbnails-mobile)"
+],
 "nissanforum.com": [
 "#sidetilewidth",
 "aside > center"
@@ -27596,6 +27927,7 @@
 ".main__ad"
 ],
 "nordstrom.com": [
+"#product-recommendations-shelf-pdp-carousel",
 "#revjet_container",
 "#sponsored-carousel-sponsored-carousel",
 ".revjet_container",
@@ -27997,6 +28329,9 @@
 ],
 "okazuch.site": [
 "#custom_html-30"
+],
+"okcfox.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "okmagazine.com": [
 "div[style=\"font-size:x-small;text-align:center;padding-top:10px\"]"
@@ -28621,6 +28956,7 @@
 ],
 "pcgamer.com": [
 "#coupons",
+".bf-banner",
 ".bordeaux-anchored-container",
 ".bordeaux-filled-slot",
 ".listingResult:has(> .sponsored-post)",
@@ -29064,7 +29400,7 @@
 ],
 "pinterest.com": [
 "[data-grid-item=\"true\"]:has([data-test-id=\"pinrep-footer\"] a[rel=\"nofollow\"])",
-"[role=\"listitem\"]:has(.box_k[class^=\"box_k margin\"] + [class^=\"box_k margin\"] span[style=\"color: var(--sema-color-text-subtle);\"])",
+"[role=\"listitem\"]:has(.box_k[class^=\"box_k margin\"] + .Flex_w .box_k[class^=\"box_k margin\"] > .Flex_w > .FlexItem_w + .FlexItem_w):not(:has([href*=\"/pin/\"]))",
 "a[href*=\"&epik=\"]"
 ],
 "pintprice.com": [
@@ -29104,7 +29440,9 @@
 "[class*=\"cell--\"]:has([role=\"link\"]:not(a))",
 "[class^=\"adsSection\"]",
 "[class^=\"gettySponsored\"]",
+"div:has(> div > button > div > div > img[src^=\"https://media.istockphoto.com/\"])",
 "div:has(> div > button):has(> div > div > [role=\"link\"] > img)",
+"div:has(> div > div > button > img[src^=\"https://media.istockphoto.com/\"])",
 "div[class*=\"SectionGroup\"] > div:has(a[href*=\"sponsored_\"])",
 "div[class*=\"container--\"] > div:not([class*=\"--\"]):has(a[href*=\"sponsored_\"])",
 "div[class]:has(> [class^=\"title--\"] a[href*=\"sponsored\"])",
@@ -30574,6 +30912,9 @@
 "#id_parent_rrPlacementTop",
 "div[data-productid]:has(a[href*=\"&fbbaid=\"])",
 "div[data-productid]:has(div.productList_sponsoredAds_RUS)"
+],
+"raleighcw.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "randalls.com": [
 ".master-product-carousel:has([data-carousel-driven=\"sponsored-products\"])",
@@ -32261,6 +32602,9 @@
 "seattlepride.org": [
 ".section_sponsorship"
 ],
+"seattlerefined.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "seattletimes.com": [
 ".H0FqVZjh86HAsl61ps5e",
 ".ad",
@@ -32672,6 +33016,9 @@
 "sinoptik.ua": [
 "#bigmirTop",
 "img[src^=\"//counter.ukr.net/\"]"
+],
+"siouxlandnews.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "sitelike.org": [
 "#HeaderAdsenseCLSFix",
@@ -33139,6 +33486,9 @@
 ".karma-sticky-rail",
 ".mntl-notification-banner"
 ],
+"southernoregoncw.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "southfloridagaynews.com": [
 ".bannergroup"
 ],
@@ -33541,6 +33891,9 @@
 "star-telegram.com": [
 ".zone",
 ".zone-el"
+],
+"star64.tv": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "staradvertiser.com": [
 ".csMon",
@@ -34438,6 +34791,9 @@
 "technobaboy.com": [
 ".code-block"
 ],
+"technobezz.com": [
+".product-recommendations-widget"
+],
 "technology.org": [
 ".techorg-banner"
 ],
@@ -34611,6 +34967,9 @@
 ".adbox",
 ".ttdadbox310",
 ".uk-background-muted"
+],
+"telemundoaustin.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "telescopius.com": [
 "tlc-ad-banner"
@@ -35031,6 +35390,18 @@
 ],
 "thecut.com": [
 ".ad"
+],
+"thecw38.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"thecw46.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"thecwtc.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"thecwtv.tv": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "thedaddy.li": [
 ".site-ad"
@@ -35514,6 +35885,9 @@
 "thenational.scot": [
 ".mar-leaderboard--top",
 ".promoted-block"
+],
+"thenationaldesk.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "thenationalherald.com": [
 "#zone298967839",
@@ -37159,6 +37533,9 @@
 "turkmenportal.com": [
 "a[data-content=\"promotion\"]"
 ],
+"turnto10.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "turtlecute.org": [
 ".notice_stack > button[role=\"link\"][aria-label]"
 ],
@@ -37630,6 +38007,9 @@
 ".force-load-ad",
 ".promo-container"
 ],
+"upnorthlive.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "upolitics.com": [
 "[style=\"padding-top:20px; text-align:center;\"]"
 ],
@@ -37777,6 +38157,9 @@
 ],
 "utterlyinteresting.com": [
 ".bm-Gu"
+],
+"utv44.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "uwufufu.com": [
 ".min-h-\\[253px\\]",
@@ -38240,8 +38623,12 @@
 ".adContainer",
 ".widget_custom_html"
 ],
+"wabm68.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "wach.com": [
-"div[class*=\"MidArticleAdUnit_\"]"
+"div[class*=\"MidArticleAdUnit_\"]",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wackojaco.com": [
 ".ya-slot"
@@ -38486,6 +38873,9 @@
 "watchadsontape.com": [
 ".play-overlay"
 ],
+"watchdaytime.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "watcher.guru": [
 ".add",
 ".add-header",
@@ -38608,11 +38998,20 @@
 "[href^=\"https://cutt.ly/\"]",
 "[rel*=\"sponsored\"]"
 ],
+"wchstv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "wcnc.com": [
 ".ad"
 ],
 "wcny.org": [
 "#soliloquy-12716"
+],
+"wcti12.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
+"wcyb.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wdhafm.com": [
 ".ad"
@@ -38897,11 +39296,17 @@
 "wfaa.com": [
 ".ad"
 ],
+"wfgxtv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "wfmynews2.com": [
 ".ad"
 ],
 "wftv.com": [
 ".arcad_feature"
+],
+"wfxl.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wgal.com": [
 "[class]:has(>[data-type])",
@@ -38910,7 +39315,8 @@
 "wgme.com": [
 "#deeper-dive-container-0",
 ".StoryPage_taboolaDeeperDive__WKVX7",
-"[data-testid=\"viewport-buffered-slot\"]"
+"[data-testid=\"viewport-buffered-slot\"]",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wgnsradio.com": [
 ".bw-special-image",
@@ -38932,7 +39338,8 @@
 ".ad"
 ],
 "wgxa.tv": [
-".promo"
+".promo",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "whakatakitimes.nz": [
 ".elementor-element-97aca2d"
@@ -39301,6 +39708,9 @@
 "wiztube.xyz": [
 "a[title=\"Free money easy\"]"
 ],
+"wjactv.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "wjbc.com": [
 "a[href^=\"http://sweetdeals.com/bloomington/deals\"]",
 "a[href^=\"https://stjude.org/radio/\"]",
@@ -39313,7 +39723,8 @@
 "aside > div:has(> div > div.ad-container)"
 ],
 "wjla.com": [
-".style_medTopAdsWrapper__rd6bz"
+".style_medTopAdsWrapper__rd6bz",
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wjr.com": [
 "img[height=\"100\"]"
@@ -39333,6 +39744,9 @@
 ],
 "wlky.com": [
 ".article-content--body-wrapper-side-floater"
+],
+"wlos.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wltreport.com": [
 ".code-block",
@@ -39563,8 +39977,12 @@
 ".blocks"
 ],
 "wpde.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]",
 "div[class^=\"index-module_featuredVideosWhiteWrapper\"]:has(> div[class^=\"index-module_videoContainer\"] > #taboola-video-reel-new-homepage)",
 "div[id^=\"taboolaContainerWrapper\"]"
+],
+"wpgh53.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wplift.com": [
 ".widget_bsa"
@@ -39621,11 +40039,17 @@
 "wsbradio.com": [
 ".arcad_feature"
 ],
+"wsbt.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "wsbtv.com": [
 ".arcad_feature"
 ],
 "wschronicle.com": [
 "img[width=\"300\"]"
+],
+"wset.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wsj.com": [
 "#coupon-links",
@@ -39678,8 +40102,14 @@
 ".hubb-at-rad-header",
 ".post--sponsored"
 ],
+"wtov9.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
+],
 "wtsp.com": [
 ".ad"
+],
+"wtwc40.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wunderground.com": [
 ".content-wrap #inner-wrap {height:100vh;}",
@@ -39688,6 +40118,9 @@
 ],
 "wusa9.com": [
 ".ad"
+],
+"wutv29.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "wuxiaworld.site": [
 ".dcads",
@@ -39714,6 +40147,9 @@
 ],
 "wwltv.com": [
 ".ad"
+],
+"wwmt.com": [
+"div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
 "www.facebook.com": [
 "#seo_pivots ~ div > div[style^=\"max-width\"] > div[class] > div[style^=\"max-width\"]:has(a[href^=\"/ads/about/?\"])",
@@ -57025,10 +57461,6 @@
 "/ad-server.": {
 "script": false
 },
-"/ad-shield/e/": {
-"script": true,
-"tp": true
-},
 "/ad.cgi?": {
 "xmlhttprequest": false
 },
@@ -60039,6 +60471,9 @@
 "aax-us-iad.amazon.com": {
 "script": true
 },
+"ablsrv.com": {
+"tp": true
+},
 "acxiomapac.com": {
 "tp": true
 },
@@ -61110,6 +61545,12 @@
 "materiel.net/r/": {
 "image": true
 },
+"matomeantena.com": {
+"ping": true
+},
+"mcloudglobal.com": {
+"tp": true
+},
 "medal.tv": {
 "ping": true
 },
@@ -61583,9 +62024,6 @@
 "scrippscontroller.com": {
 "tp": true
 },
-"sea-nov-1.com": {
-"tp": true
-},
 "search.brave.com/api/feedback": {
 "tp": false
 },
@@ -61942,6 +62380,9 @@
 "script": true,
 "tp": true
 },
+"vinub.com": {
+"tp": true
+},
 "viralize.tv/t-bid-done/": {
 "image": true
 },
@@ -62000,6 +62441,10 @@
 },
 "woopra-ns.com": {
 "tp": true
+},
+"workers.dev/init": {
+"tp": true,
+"xmlhttprequest": true
 },
 "wowtcgloot.com/share/?d=": {
 "tp": true
@@ -63401,6 +63846,9 @@
 ],
 "eldorado.gg/main.$script,replace=/\\,dataunlocker:\\{scriptname:\\\".": [
 "?\\\"\\}//"
+],
+"electroverse.com/": [
+"/script.js"
 ],
 "enuri.com/": [
 "/js/logtailfunc.js"
