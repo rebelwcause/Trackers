@@ -8662,7 +8662,6 @@
 "tatilbudur.com/q8rlk3/",
 "tcafe21.com/plugin/perf/",
 "tcloudbase.com/access?",
-"tdum.alibaba.com/dss.js",
 "teamtailor.com/pageview",
 "teamviewer.com/api/log/",
 "tech426.com/pub/",
@@ -15677,6 +15676,7 @@
 ],
 "dailymotion.com": [
 ".WatchingDiscovery__adSection___eLtfR",
+"[class*=\"WatchingDiscoveryDesktop__adSection___\"]",
 "div[class^=\"AdBanner\"]",
 "div[class^=\"DisplayAd\"]",
 "div[class^=\"NewWatchingDiscovery__adSection\"]",
