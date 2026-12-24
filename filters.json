@@ -662,6 +662,7 @@
 "/analytics/click?",
 "/analytics/collect?",
 "/analytics/comscore.js",
+"/analytics/data-collector.",
 "/analytics/dist/analytics.min.js",
 "/analytics/embed/",
 "/analytics/event",
@@ -1798,6 +1799,7 @@
 "/gtm.min.js",
 "/gtm/gtm-",
 "/gtmdatalayer.js",
+"/gtmetrics/",
 "/gtmtracking.js",
 "/gv-analytics/",
 "/h.gif?",
@@ -2975,6 +2977,7 @@
 "/shopify_stats.js",
 "/shopifycloud/consent-tracking-api/",
 "/shopifycloud/media-analytics/",
+"/shopifycloud/privacy-banner/privacy-banner.js",
 "/shopifycloud/privacy-banner/storefront-banner.js",
 "/shopifycloud/shopify/assets/shop_events_listener-",
 "/shopifycloud/web-pixels-manager/",
@@ -5060,6 +5063,7 @@
 "cdn.cr.org/etc/designs/electronics/clientlibs/tracking.js",
 "cdn.cuty.io/fps.js",
 "cdn.deporvillage.com/tracking-library/",
+"cdn.diginetica.net/fingerprint/",
 "cdn.drda.io/scripts/analytics/",
 "cdn.dsmcdn.com/frontend/web/production/dom-event-tracker-",
 "cdn.dsmcdn.com/sfx/mergen/",
@@ -5223,6 +5227,8 @@
 "clarksvilleonline.com/cols/",
 "clash.gg/embed-ad/",
 "classdojo.com/logs/",
+"classicrank.com/api/hi?",
+"classicrank.com/assets/cr-analytics.js",
 "claude.ai/sentry",
 "cleantalk.org/pixel/",
 "clearbuy.com/api/cookie",
@@ -5372,6 +5378,8 @@
 "consent.trustarc.com/bannermsg?",
 "consent.trustarc.com/noticemsg?",
 "conservativebrief.com/18ep/",
+"console.api.aws/telemetry/",
+"console.aws.amazon.com/panoramaroute",
 "consoletarget.com/js/pp.js",
 "constellation.networknmedia.com/cdn-cgi/trace",
 "construction21.org/ga.js",
@@ -6239,6 +6247,7 @@
 "greynoise.io/nvhc9u4gxsagnjy3zgq0mgviyjgwotvlodlmmjc1njm5/",
 "gridinsoft.com/assets/js/report-ad-frequency.js",
 "gridinsoft.com/assets/js/report-ads.js",
+"gridinsoft.com/assets/js/trojan-scanner-report-banner.js",
 "groceries.morrisons.com/events/",
 "grok.com/_data/v1/a/",
 "grok.com/_data/v1/events",
@@ -6347,6 +6356,7 @@
 "hindustantimes.com/res/images/one-pixel.png",
 "hinoki.security/analytics/",
 "hinoki.security/ingest/",
+"hisarhospital.com/fdyr/",
 "history.com/editorial/vendor/adobe/",
 "hitleap.com/assets/banner",
 "hittracker.org/count.php",
@@ -6429,6 +6439,7 @@
 "i.ibb.co/spx1r6pf/banner-1.png",
 "i.s-microsoft.com/wedcs/ms.js",
 "iamcdn.net/players/custom-banner.js",
+"ibaotv.com/xhs/c.js",
 "ibm.com/analytics/build/bluemix-analytics.min.js",
 "ibmcloud.com/collector/",
 "iboysoft.com/js/track.js",
@@ -6497,6 +6508,7 @@
 "impressivetimes.com/wp-content/uploads/2024/07/primary-plus-advt.jpg",
 "in.com/common/script_catch.js",
 "incapdns.net/monitor.js",
+"incogni.com/fpomup/",
 "incognia.com/web/events/",
 "incomaker.com//tracking/",
 "incrementxplay.com/api/adserver/",
@@ -7505,6 +7517,7 @@
 "pandora.com/api/v1/ad/",
 "pandora.com/ping.txt",
 "pandora.com/web-client-assets/displayadframe.",
+"panorama.console.api.aws/panoramaroute",
 "parade.com/.api/admiral",
 "paradehomeandgarden.com/.api/admiral",
 "paradepets.com/.api/admiral",
@@ -8453,6 +8466,7 @@
 "static.searchiq.co/t/pxl.gif",
 "static.shop-apotheke.com/media/js/shopmonitor3.js",
 "static.shopmy.us/affiliates/sms_aff_clicktrack.js",
+"static.slatecdn.net/mixpanel/",
 "static.sunmedia.tv/integrations/",
 "static.talpanetwork.com/prod/js/components/talpa-analytics/",
 "static.teimg.com/analytics.js",
@@ -8662,6 +8676,7 @@
 "tatilbudur.com/q8rlk3/",
 "tcafe21.com/plugin/perf/",
 "tcloudbase.com/access?",
+"tdum.alibaba.com/dss.js",
 "teamtailor.com/pageview",
 "teamviewer.com/api/log/",
 "tech426.com/pub/",
@@ -8685,6 +8700,9 @@
 "teluguwebsite.com/meerutelugaa.gif",
 "teluguwebsite.com/radio.jpg",
 "tempr.email/public/responsive/gfx/awrapper/",
+"tenbizt.com/w3v.gif?",
+"tenbizt.com/w3v?",
+"tenbizt.com/wp-content/mu-plugins/pvc-fast/count.php",
 "tend-table.com/cgi-bin/weblog.dll",
 "tennis.com/assets/js/libraries/render-adv.js",
 "terabox.app/api/ad/",
@@ -9184,6 +9202,7 @@
 "web.tv/analytics/",
 "web.whatsapp.com/wam",
 "webapi.depop.com/api/v1/performance/collect/",
+"webapi.tresorit.com/v1/weblogformdata/",
 "webapi.wral.com/api/analytics/",
 "webassign.net/services/cubby/bff/analytics",
 "webbff.eu.4game.com/api/exporter/events",
@@ -10535,6 +10554,9 @@
 ".ad-box-pc-3",
 ".ad-box-right-pc-1"
 ],
+"amasian.tv": [
+".gam-slot-placeholder"
+],
 "amateurphotographer.com": [
 "#VideoAdContainer",
 ".c-squirrel-embed",
@@ -10773,6 +10795,9 @@
 ],
 "animespirit.*": [
 "#CollapsiblePanel_Statistics"
+],
+"animesuperhero.com": [
+"[data-widget-key=\"monuadsafterspotlight\"]"
 ],
 "aninews.in": [
 "#parentDiv0"
@@ -15154,8 +15179,10 @@
 "#cn-header-placeholder",
 ".a49292cf69626",
 ".b6470de94dc",
+".footer-sticky-placeholder",
 ".rexas-presale",
-".sponsored-button-group"
+".sponsored-button-group",
+"[data-rail-corner]"
 ],
 "cryptobriefing.com": [
 ".ad-banner",
@@ -15194,7 +15221,9 @@
 "[class*=\"clickout-\"]"
 ],
 "cryptonomist.ch": [
-".ads"
+".ads",
+".cn-aff",
+".cn-sec--partner"
 ],
 "cryptopolitan.com": [
 ".crp_ads_container",
@@ -15430,6 +15459,10 @@
 "cwtreasurevalley.com": [
 "div[class^=\"StoryPage_taboolaDeeperDive\"]"
 ],
+"cxtvlive.com": [
+".cxa",
+".cxa-old"
+],
 "cyberchef.org": [
 "#workspace-wrapper > [id][style*=\"height\"] {height: 100% !important}"
 ],
@@ -15463,6 +15496,9 @@
 ],
 "cybersecuritynews.com": [
 ".td-header-sp-recs"
+],
+"cybo.com": [
+".ad-container"
 ],
 "cyclenews.com": [
 "#pamnew"
@@ -28504,6 +28540,9 @@
 "ul > li:has(> div[class^=\"adg_\"])",
 "ul > li:has(> div[id^=\"taboola-mid-home-stream\"])"
 ],
+"onejailbreak.com": [
+"div[id^=\"slot-in-article-\"]"
+],
 "onetvasia.com": [
 ".advertisement",
 ".pane-dart-dart-tag-300x250-rectangle"
@@ -29049,6 +29088,10 @@
 ],
 "pc-games.eu.org": [
 "a[href=\"javascript:void(0)\"]"
+],
+"pcbshopper.com": [
+".textwidget > div[style]:has(> a[rel=\"sponsored\"])",
+".well > aside.enhanced-text-widget:has(> div > a[rel=\"sponsored\"])"
 ],
 "pcgamebenchmark.com": [
 "#nn_astro_wrapper",
@@ -33163,6 +33206,7 @@
 "skylinewebcams.com": [
 "#hostedby",
 "#skylinewebcams-ads2",
+".adbox",
 ".cam-vert",
 ".text-center.cam-light",
 "[style=\"width:100%;text-align:center\"]"
@@ -35397,6 +35441,7 @@
 ".fixedUnit",
 ".footerRoot",
 ".fullWidthDisplay",
+".home-sponsored",
 ".sponsoredArticle",
 ".stickyFooter",
 ".strip-ad--top"
@@ -38627,6 +38672,12 @@
 "vogue.in": [
 ".ad"
 ],
+"voiceoverherald.com": [
+"#text-5",
+".ves-hdr",
+".vesad",
+".vrds-widget"
+],
 "volkswagenforum.com": [
 "#sidetilewidth",
 "aside > center"
@@ -39312,6 +39363,9 @@
 ],
 "wedg.com": [
 "a[href*=\"716jobfair.com\"]"
+],
+"weebcentral.com": [
+".relative:has(> a[rel~=\"sponsored\"])"
 ],
 "weekand.com": [
 ".ar16-9",
@@ -40024,6 +40078,9 @@
 ".adv1WA1440",
 ".adv2WA1440"
 ],
+"worldcam.eu": [
+".adv-webcam-wrapper"
+],
 "worldcrunch.com": [
 "#wc_leaderboard",
 ".newspack-placeholder"
@@ -40427,6 +40484,9 @@
 ".topbox2 > div.\u201dsmanone\u201d",
 ".underbox"
 ],
+"xrpscan.com": [
+"[data-testid=\"banner-ad\"]"
+],
 "xtra.com.my": [
 "div[style*=\"width:300px\"]"
 ],
@@ -40731,6 +40791,7 @@
 ".ytd-watch-flexy > .ytd-watch-next-secondary-results-renderer > ytd-ad-slot-renderer.ytd-watch-next-secondary-results-renderer",
 ".ytd-watch-flexy > ytd-merch-shelf-renderer > #main.ytd-merch-shelf-renderer",
 ".ytp-suggested-action > .ytp-suggested-action-badge",
+".ytp-timely-shelf-overlay",
 "yt-overlay-product-sticker",
 "ytd-item-section-renderer > .ytd-item-section-renderer > ytd-ad-slot-renderer.style-scope",
 "ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer)"
@@ -42664,6 +42725,7 @@
 "#adsLREC",
 "#adsLeft",
 "#adsLinkFooter",
+"#adsMiddle",
 "#adsMobileFixed",
 "#adsMpu",
 "#adsPanel",
@@ -56558,6 +56620,9 @@
 "packhacker.com",
 "packinsider.com"
 ],
+".adtop": [
+"twitter-kentei-2026.pages.dev"
+],
 ".adv-banner": [
 "brandexperience-group.com"
 ],
@@ -60612,6 +60677,9 @@
 "acxiomapac.com": {
 "tp": true
 },
+"ad2adnetwork.biz": {
+"tp": true
+},
 "adblock-tester.com/banners/": {
 "tp": false
 },
@@ -61204,6 +61272,9 @@
 "e-goi.com": {
 "tp": true
 },
+"ea6c0ac4.xyz": {
+"main_frame": true
+},
 "ebtrk1.com": {
 "tp": true
 },
@@ -61337,9 +61408,6 @@
 "ping": true,
 "xmlhttprequest": true
 },
-"fstats.xyz": {
-"tp": true
-},
 "futurecdn.net/bordeaux.js": {
 "xmlhttprequest": true
 },
@@ -61419,9 +61487,6 @@
 "image": true
 },
 "gvl-dev.setupcmp.com": {
-"tp": true
-},
-"hashing.win": {
 "tp": true
 },
 "heg-cp.com/upm/": {
@@ -61716,9 +61781,6 @@
 "mobalyzer.net": {
 "tp": true
 },
-"mobee.xyz": {
-"tp": true
-},
 "mobile-ads.fetish-matters.net": {
 "main_frame": true
 },
@@ -61778,9 +61840,6 @@
 },
 "naturalnews.com/wp-content/themes/naturalnews-child/": {
 "script": true
-},
-"neatstats.com": {
-"tp": true
 },
 "neowin.net/ws/": {
 "websocket": true
@@ -61906,9 +61965,6 @@
 },
 "ph.givebutter.com": {
 "ping": true
-},
-"pingclock.net": {
-"tp": true
 },
 "pivol.com/analytic/": {
 "tp": true
@@ -62344,17 +62400,11 @@
 "t.paypal.com": {
 "image": true
 },
-"tagdatax.com": {
-"tp": true
-},
 "tagmngrs.com": {
 "tp": true
 },
 "tags.news.com.au": {
 "script": true
-},
-"tagstaticx.com": {
-"tp": true
 },
 "tagtray.com/api": {
 "tp": true
@@ -62543,6 +62593,10 @@
 "tp": true
 },
 "w3track.com/newtrk/": {
+"tp": true
+},
+"wargamings.net": {
+"script": true,
 "tp": true
 },
 "wc.yahoodns.net": {
@@ -63233,6 +63287,10 @@
 "api.a-bly.com/api/": [
 "/ad/events/",
 "/retail_ad/display-event"
+],
+"api.atomicmail.io/v": [
+"/nudges/visit",
+"/users/analytics/"
 ],
 "api.babbel.io/gamma/": [
 "/events"
@@ -64252,6 +64310,9 @@
 ],
 "gratis.com/ccstoreui/": [
 "/analytics/visitorsmetric"
+],
+"gridinsoft.com/assets/": [
+"/report-entry.js"
 ],
 "grizly.": [
 "/metrics/"
@@ -65538,6 +65599,9 @@
 ],
 "wikihow.com/": [
 "?events="
+],
+"wikily.gg/": [
+"/api/event"
 ],
 "witbee.com": [
 "/collect"
