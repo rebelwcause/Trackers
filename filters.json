@@ -1924,6 +1924,7 @@
 "/index.track?",
 "/indextools.js",
 "/infocookies.",
+"/ingest/event?",
 "/ingest/i/v0/",
 "/inline-pixel.js",
 "/inpl.measure.jssc",
@@ -5689,6 +5690,8 @@
 "duckduckgo.com/y.js?ifu=",
 "ducttapeai.com/api/tracking/event",
 "dud.allarknow.online/stat",
+"duetdisplay.com/api/track-landing-view?",
+"duetdisplay.com/js/landing-analytics.js",
 "dugout.co/das2.js",
 "dumbingofage.com/?feed-stats-post-id=",
 "dungatv.xyz/buceta.php",
@@ -7494,6 +7497,7 @@
 "orbitz.com/cl/data/typeahead_client_metrics.json",
 "orbitz.com/minify/client-logger-bundle-",
 "orbitz.com/tagging-client",
+"orcarouter.ai/api/acq/track",
 "order.buywithprime.amazon.com/log",
 "ordergroove.com/log/offer?",
 "organicfruitapps.com/analytics",
@@ -8011,7 +8015,6 @@
 "russian.rt.com/nbc/",
 "russianfood.com/js/informb_stat.core.js",
 "rxless.com/beacon/",
-"s-cdn.anthropic.com/s.js",
 "s.boink.website/js/pa-",
 "s.cdin.me/i.php",
 "s.click.aliexpress.com/af_pixel.htm",
@@ -9238,6 +9241,8 @@
 "webmd.com/static/v/c?",
 "webrazzi.com/api/post/stats",
 "webseed.com/wp/",
+"website-editor.net/feature/metrics",
+"website-editor.net/performance/",
 "websiteplanet.com/wp-content/themes/websiteplanet/js/header-footer.js",
 "websolutions.it/statistiche/",
 "webstatic.miyoushe.com/dora/biz/mihoyo-h5log/",
@@ -12235,7 +12240,9 @@
 "bing.com": [
 "#b_wt_adepd",
 "#bepfo.popup[style^=\"visibility: visible\"]",
+".ad_cvr",
 ".ad_sc",
+".ad_scpa",
 ".adsMvCarousel",
 ".b_ad",
 ".b_adBottom",
@@ -14834,6 +14841,7 @@
 ".advertisement"
 ],
 "controllerstech.com": [
+".code-block:has(> [id^=\"rotator\"])",
 "a[rel*=\"sponsored\"]"
 ],
 "convars.com": [
@@ -19057,6 +19065,10 @@
 ".f1-dfp-banner-wrapper",
 ".js-promo-item"
 ],
+"forth.news": [
+".ad",
+".adInFeed"
+],
 "fortinos.ca": [
 ".block-wrapper:has(.element-header__sponsoredLabel)"
 ],
@@ -19686,6 +19698,9 @@
 "._1pjMr",
 ".colombia",
 ".dfp"
+],
+"gadgetsnow.indiatimes.com": [
+"div[data-socialwidgetstartmsid] > div[class]:not([id]) > div:has(> .wdt-taboola)"
 ],
 "gadgetstouse.com": [
 ".td-ss-main-sidebar"
@@ -21050,6 +21065,9 @@
 "handgunsmag.com": [
 ".video-detail-player"
 ],
+"hands.net": [
+"#recommendarea-cate"
+],
 "hanime.tv": [
 ".ad-event",
 ".desktop.htvad",
@@ -21494,9 +21512,6 @@
 ],
 "historycollection.com": [
 "div[class^=\"cis_add_block\"]"
-],
-"historydefined.net": [
-".mv-ad-box"
 ],
 "historyextra.com": [
 ".stitcher-ad--dai-placeholder"
@@ -22396,7 +22411,8 @@
 "#thirdparty01",
 "#top_banner",
 ".ad_300x250",
-".addressed_cls"
+".addressed_cls",
+"[data-exs-config]"
 ],
 "indysmix.com": [
 ".block-content > a[href^=\"https://sweetjack.com/local\"]"
@@ -29521,7 +29537,6 @@
 ],
 "pickleballleagues.com": [
 ".justify-center.flex.w-full:has([name])",
-".min-\\[500px\\]\\:col-span-2.justify-center.flex.w-full:has(.pickleballleagues-com_incontent_300x250_reusable)",
 ".pickleballleagues-com_incontent_728_reusable",
 ".pickleballleagues-com_leaderboard_atf"
 ],
@@ -37869,6 +37884,7 @@
 ".promotion",
 ".stream-item-group-start[label=\"promoted\"]",
 ".tweet:has(.promo)",
+"[data-href^=\"/search\"][data-href*=\"src=promoted_trend_click\"]",
 "[data-testid=\"primaryColumn\"] [data-testid=\"cellInnerDiv\"] > div:has([data-testid$=\"-impression-pixel\"]):remove()",
 "a[href*=\"src=promoted_trend_click\"]",
 "a[href*=\"src=promoted_trend_click\"] + div",
@@ -37878,7 +37894,8 @@
 "div[data-testid=\"eventHero\"]:has(path[d$=\"10H8.996V8h7v7z\"])",
 "div[data-testid=\"placementTracking\"]:has(div[data-testid$=\"-impression-pixel\"])",
 "div[data-testid=\"trend\"]:has(path[d$=\"10H8.996V8h7v7z\"])",
-"div[role=\"article\"]:has([id$=\"-promoted\"])"
+"div[role=\"article\"]:has([id$=\"-promoted\"])",
+"li[data-index]:has(a[target=\"_blank\"][rel][href*=\"twclid=\"])"
 ],
 "twstalker.com": [
 "div[style^=\"max-width: 728px; width: 100%;\"]"
@@ -40420,6 +40437,7 @@
 ".promotion",
 ".stream-item-group-start[label=\"promoted\"]",
 ".tweet:has(.promo)",
+"[data-href^=\"/search\"][data-href*=\"src=promoted_trend_click\"]",
 "[data-testid=\"primaryColumn\"] [data-testid=\"cellInnerDiv\"] > div:has([data-testid$=\"-impression-pixel\"]):remove()",
 "[id^=\"urt\"] > ul > li:has([class*=\"data-ad-disclosure\"])",
 "[id^=\"urt\"] > ul > li:has([target=\"_blank\"][href*=\"?twclid=\"])",
@@ -40433,7 +40451,8 @@
 "div[data-testid=\"eventHero\"]:has(path[d$=\"10H8.996V8h7v7z\"])",
 "div[data-testid=\"placementTracking\"]:has(div[data-testid$=\"-impression-pixel\"])",
 "div[data-testid=\"trend\"]:has(path[d$=\"10H8.996V8h7v7z\"])",
-"div[role=\"article\"]:has([id$=\"-promoted\"])"
+"div[role=\"article\"]:has([id$=\"-promoted\"])",
+"li[data-index]:has(a[target=\"_blank\"][rel][href*=\"twclid=\"])"
 ],
 "x.facebook.com": [
 "article:has(footer > div > div > a[href^=\"/friends/center/?fb_ref=\"])"
@@ -40918,12 +40937,16 @@
 "zerohedge.com": [
 "#content-pack",
 "#in-content-video",
+"#store-promo",
+".adv",
 ".leaderboard-container",
 ".left-rail",
 ".mixed-in-content",
 ".native",
 ".rectangle",
 ".rectangle-large",
+".zh-sticky-leaderboard-bar",
+".zh-sticky-top-spacer",
 "[class^=\"PromoButton\"]",
 "a[class^=\"endorsement\"]",
 "div[class^=\"AdvertisingSlot_\"]"
@@ -46460,6 +46483,7 @@
 "#usrConsent",
 "#usrcookies",
 "#v-cookielaw",
+"#vastnode",
 "#velsof_wheel_container",
 "#vert-ads",
 "#vertAd2",
@@ -60750,6 +60774,9 @@
 "adglidepro.com": {
 "main_frame": true
 },
+"adhitzads.com": {
+"tp": true
+},
 "adnanny.com": {
 "tp": true
 },
@@ -61329,6 +61356,9 @@
 "eevblog.com/images/comm/": {
 "image": true
 },
+"ela-3-tnk.com": {
+"tp": true
+},
 "elementagames.com/server/index.php/home/point": {
 "xmlhttprequest": true
 },
@@ -61520,9 +61550,6 @@
 },
 "gomsop.com": {
 "main_frame": true
-},
-"gosupersonic.ai": {
-"tp": true
 },
 "graph.org/file/": {
 "tp": true
@@ -61892,6 +61919,10 @@
 "naturalnews.com/wp-content/themes/naturalnews-child/": {
 "script": true
 },
+"nekostream.site": {
+"script": true,
+"tp": true
+},
 "neowin.net/ws/": {
 "websocket": true
 },
@@ -61905,6 +61936,9 @@
 "script": true
 },
 "netreviews.eu/index.php?action=act_access&": {
+"tp": true
+},
+"newdosug.eu": {
 "tp": true
 },
 "newrrb.bid": {
@@ -62186,9 +62220,6 @@
 "sub_frame": true,
 "tp": true,
 "xmlhttprequest": true
-},
-"referforex.com": {
-"tp": true
 },
 "regfiles.net/0/": {
 "script": true
@@ -62472,6 +62503,9 @@
 "targetfax.com": {
 "script": true
 },
+"targetmatch.co": {
+"main_frame": true
+},
 "tatrck.com": {
 "main_frame": true
 },
@@ -62553,6 +62587,9 @@
 "tribdss.com/meter/": {
 "tp": true
 },
+"trigr.co": {
+"tp": true
+},
 "trkpostback.com": {
 "main_frame": true
 },
@@ -62608,13 +62645,13 @@
 "uriports.com/reports/": {
 "tp": true
 },
+"user-api.com": {
+"tp": true
+},
 "validate.onecount.net": {
 "image": true
 },
 "vast.com/vimpressions.js": {
-"tp": true
-},
-"vendri.io": {
 "tp": true
 },
 "verdepromo.info": {
@@ -62644,6 +62681,9 @@
 "tp": true
 },
 "vivociti.com/images/": {
+"tp": true
+},
+"vmmpxl.com": {
 "tp": true
 },
 "w3track.com/newtrk/": {
@@ -62755,6 +62795,8 @@
 },
 "url_wc_patterns": {
 "&gtm=": [
+"&cx=",
+"&gcd=",
 "&tag_exp="
 ],
 "&pload=": [
@@ -63041,6 +63083,9 @@
 "/snowplow.": [
 ".js"
 ],
+"/splash.php?": [
+"idzone="
+],
 "/ss/o/": [
 ".gif"
 ],
@@ -63112,6 +63157,9 @@
 ],
 "7phsx1bxhf.execute-api.": [
 ".amazonaws.com/collect"
+],
+"://analytics2.": [
+"/api/event"
 ],
 "://b.": [
 "/vanity/?"
@@ -63347,6 +63395,9 @@
 "api.a-bly.com/api/": [
 "/ad/events/",
 "/retail_ad/display-event"
+],
+"api.agrd-tm.com/api/v": [
+"/event"
 ],
 "api.atomicmail.io/v": [
 "/nudges/visit",
@@ -64647,6 +64698,9 @@
 ],
 "lg-chatbot.com/chatbot/v": [
 "/api/client_logger"
+],
+"lightning-recommend.io/api/": [
+"/tracking/"
 ],
 "lightstep.medium.systems": [
 "/reports"
